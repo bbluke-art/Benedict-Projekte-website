@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Adventures | Thai Ventures</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl font-bold text-center text-teal-600 mb-2">Holiday Adventures</h1>
+            <p class="text-center text-gray-600 mb-12">Exploring Thailand's diverse landscapes and festivals</p>
+            
+            <div class="mb-8">
+                <img src="http://static.photos/travel/1024x576/42" alt="Thai holiday" class="w-full rounded-xl shadow-lg">
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Cultural Exploration</h2>
+                    <p class="text-lg mb-4">Documenting my travels throughout Thailand, from bustling city festivals to tranquil island retreats.</p>
+                    <p class="text-lg mb-4">Each holiday provides unique insights into Thai traditions, food, and local customs that I share through photography and writing.</p>
+                    <p class="text-lg mb-6">Recent adventures include Songkran water festival, Loy Krathong lanterns, and exploring the northern hill tribes.</p>
+                    
+                    <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-gold-500">
+                        <h3 class="text-xl font-bold text-gold-600 mb-4">Highlights</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
+                                <span>Participating in local festivals</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
+                                <span>Off-the-beaten-path destinations</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
+                                <span>Cultural immersion experiences</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Gallery & Resources</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Recent Trips</h3>
+                            <ul class="list-disc pl-5">
+                                <li class="mb-1">Chiang Mai Flower Festival</li>
+                                <li class="mb-1">Krabi Island Hopping</li>
+                                <li class="mb-1">Isaan Temple Exploration</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Travel Tips</h3>
+                            <p>Best times to visit, packing lists, and cultural etiquette guides for various Thai destinations.</p>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Photo Gallery</h3>
+                            <p>A visual journey through Thailand's most beautiful and interesting locations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Learning App | Thai Ventures</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<body class="bg-gray-50 font-sans">
+    <custom-navbar></custom-navbar>
+
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+
+            <!-- Title -->
+            <h1 class="text-3xl font-bold text-center text-teal-600 mb-2 fade-in">
+                Thai Language Learning App
+            </h1>
+            <p class="text-center text-gray-600 mb-12 fade-in delay-100">
+                Practical Thai for everyday communication
+            </p>
+
+            <!-- Hero image -->
+            <div class="mb-10 fade-in delay-200">
+                <img src="https://images.unsplash.com/photo-1589149098258-3e9102cd63d3?q=80&w=1200&auto=format" 
+                     alt="Language learning app" 
+                     class="w-full rounded-xl shadow-lg">
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 fade-in delay-300">
+
+                <!-- LEFT COLUMN -->
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Project Overview</h2>
+
+                    <p class="text-lg mb-4">
+                        Developing a mobile application to help foreigners learn practical Thai 
+                        language skills for daily life.
+                    </p>
+
+                    <p class="text-lg mb-4">
+                        The app focuses on conversational phrases, pronunciation, and cultural 
+                        context rather than complex grammar.
+                    </p>
+
+                    <p class="text-lg mb-6">
+                        Features include speech recognition, interactive exercises, and realistic 
+                        scenario simulations.
+                    </p>
+
+                    <!-- Key Features Box -->
+                    <div class="bg-teal-50 px-6 py-6 rounded-xl border-l-4 border-yellow-500">
+                        <h3 class="text-xl font-bold text-yellow-600 mb-4">Key Features</h3>
+                        <ul class="space-y-3">
+
+                            <li class="flex items-start">
+                                <i data-feather="mic" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Pronunciation practice with voice recognition</span>
+                            </li>
+
+                            <li class="flex items-start">
+                                <i data-feather="smartphone" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Offline functionality</span>
+                            </li>
+
+                            <li class="flex items-start">
+                                <i data-feather="bookmark" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Contextual learning for real-life situations</span>
+                            </li>
+
+                            <li class="flex items-start">
+                                <i data-feather="award" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Progress tracking and achievements</span>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Development Progress</h2>
+                    
+                    <div class="space-y-8">
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Current Stage</h3>
+                            <p class="text-gray-700">
+                                Beta testing with a small group of users to gather feedback on 
+                                usability and content quality.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Technologies Used</h3>
+                            <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                                <li>React Native for cross-platform development</li>
+                                <li>Firebase for backend services</li>
+                                <li>Speech recognition APIs</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Future Plans</h3>
+                            <p class="text-gray-700">
+                                Adding more situational modules (market, restaurant, transportation) 
+                                and expanding to include reading & writing components.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Get Involved</h3>
+                            <p class="text-gray-700">
+                                Interested beta testers can contact me to try the app and provide 
+                                valuable feedback.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

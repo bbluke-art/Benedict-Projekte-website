@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Projects | Thai Ventures</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<body class="bg-gray-50 font-sans">
+    <custom-navbar></custom-navbar>
+
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-3xl font-bold text-center text-teal-600 mb-12 fade-in">
+                My Official Projects
+            </h1>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- IT Courses -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105 fade-in delay-100">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format" 
+                         alt="IT Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <div class="bg-teal-100 text-teal-800 p-2 rounded-full mr-3">
+                                <i data-feather="code" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold">IT Education</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Teaching essential digital skills to students and professionals,
+                            preparing them for opportunities in Thailand's growing tech industry.
+                        </p>
+                        <a href="it-courses.html" class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Royal Rangers -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105 fade-in delay-200">
+                    <img src="https://images.unsplash.com/photo-1509833720605-70ee3fc3b372?q=80&w=1200&auto=format" 
+                         alt="Royal Rangers" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <div class="bg-yellow-100 text-yellow-800 p-2 rounded-full mr-3">
+                                <i data-feather="compass" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold">Royal Rangers</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Christian scouting program focusing on leadership development,
+                            outdoor adventure, and spiritual growth through mentorship.
+                        </p>
+                        <a href="royal-rangers.html" class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- English Tuition -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105 fade-in delay-300">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format" 
+                         alt="English Education" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <div class="bg-teal-100 text-teal-800 p-2 rounded-full mr-3">
+                                <i data-feather="book-open" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold">English Tuition</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Engaging English classes helping students build confidence,
+                            fluency, and practical speaking skills for real-life situations.
+                        </p>
+                        <a href="english-tuition.html" class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Football Training -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105 fade-in delay-400">
+                    <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?q=80&w=1200&auto=format" 
+                         alt="Football Training" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <div class="bg-yellow-100 text-yellow-800 p-2 rounded-full mr-3">
+                                <i data-feather="activity" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold">Football Training</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            A structured youth football program promoting teamwork, discipline,
+                            fitness, and long-term player development.
+                        </p>
+                        <a href="football-training.html" class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

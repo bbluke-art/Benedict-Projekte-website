@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Projects | Thai Ventures</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl font-bold text-center text-teal-600 mb-2">Coding Projects</h1>
+            <p class="text-center text-gray-600 mb-12">Creative programming solutions inspired by life in Thailand</p>
+            
+            <div class="mb-8">
+                <img src="http://static.photos/technology/1024x576/8" alt="Coding projects" class="w-full rounded-xl shadow-lg">
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Development Initiatives</h2>
+                    <p class="text-lg mb-4">Building software tools and applications that solve local problems or enhance my teaching capabilities.</p>
+                    <p class="text-lg mb-4">These projects range from educational tools to productivity applications, often incorporating Thai language and cultural elements.</p>
+                    <p class="text-lg mb-6">Each project serves as both a learning experience and a potential solution for challenges I encounter in Thailand.</p>
+                    
+                    <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-gold-500">
+                        <h3 class="text-xl font-bold text-gold-600 mb-4">Current Projects</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
+                                <span>Thai language learning tools</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
+                                <span>Community resource mapping</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
+                                <span>Educational game development</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Technical Details</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Technologies Used</h3>
+                            <ul class="list-disc pl-5">
+                                <li class="mb-1">JavaScript/TypeScript</li>
+                                <li class="mb-1">React & Node.js</li>
+                                <li class="mb-1">Python for data analysis</li>
+                                <li class="mb-1">Mobile app frameworks</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Open Source</h3>
+                            <p>Many projects are available on GitHub as open source, inviting collaboration from local and international developers.</p>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Teaching Integration</h3>
+                            <p>Using these projects as teaching tools to demonstrate real-world programming concepts to my students.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

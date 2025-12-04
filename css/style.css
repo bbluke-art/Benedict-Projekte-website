@@ -1,0 +1,52 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Base styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* SAFE delay classes (not overwriting Tailwind) */
+.fade-delay-100 {
+    animation-delay: 0.1s;
+}
+
+.fade-delay-200 {
+    animation-delay: 0.2s;
+}
+
+/* Project card hover effect */
+.project-card:hover {
+    box-shadow: 
+        0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Gradient Button */
+.btn-gradient {
+    background: linear-gradient(135deg, #38B2AC 0%, #319795 100%);
+}
+
+.btn-gradient:hover {
+    background: linear-gradient(135deg, #319795 0%, #2C7A7B 100%);
+}

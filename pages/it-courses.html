@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Courses | Thai Ventures</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<body class="bg-gray-50 font-sans">
+    <custom-navbar></custom-navbar>
+
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+
+            <!-- Title -->
+            <h1 class="text-3xl font-bold text-center text-teal-600 mb-2 fade-in">
+                IT Education Programs
+            </h1>
+            <p class="text-center text-gray-600 mb-12 fade-in delay-100">
+                Empowering Thai students with essential digital skills
+            </p>
+
+            <!-- Hero image -->
+            <div class="mb-10 fade-in delay-200">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format"
+                     alt="IT Course"
+                     class="w-full rounded-xl shadow-lg">
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 fade-in delay-300">
+
+                <!-- LEFT COLUMN -->
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Program Overview</h2>
+
+                    <p class="text-lg mb-4">
+                        Our IT education initiative provides comprehensive digital skills training
+                        for students and professionals across Thailand.
+                    </p>
+
+                    <p class="text-lg mb-4">
+                        Courses range from basic computer literacy to advanced programming,
+                        designed to meet the needs of Thailand’s rapidly growing tech sector.
+                    </p>
+
+                    <p class="text-lg mb-6">
+                        We emphasize practical, hands-on learning and real-world application
+                        of technical skills to prepare students for real careers.
+                    </p>
+
+                    <!-- Course List Box -->
+                    <div class="bg-teal-50 px-6 py-6 rounded-xl border-l-4 border-yellow-500">
+                        <h3 class="text-xl font-bold text-yellow-600 mb-4">Course Offerings</h3>
+
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Basic Computer Skills</span>
+                            </li>
+
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Web Development Fundamentals</span>
+                            </li>
+
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Mobile App Development</span>
+                            </li>
+
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-500 mr-3 mt-1"></i>
+                                <span>Digital Marketing</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Program Details</h2>
+
+                    <div class="space-y-8">
+                        
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Who Can Join</h3>
+                            <p class="text-gray-700">
+                                High school students, university students, and young professionals aged 15–30.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Schedule</h3>
+                            <p class="text-gray-700">
+                                Evening and weekend classes available at multiple locations in Chiang Mai.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Equipment</h3>
+                            <p class="text-gray-700">
+                                Computers and materials provided — students only need motivation and curiosity.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Certification</h3>
+                            <p class="text-gray-700">
+                                Participants receive completion certificates recognized by local tech employers.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

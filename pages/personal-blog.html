@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Blog | Thai Ventures</title>
+    <meta name="description" content="Personal stories, cultural insights, expat experiences, and travel moments from life in Thailand.">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind + Feather Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <custom-navbar></custom-navbar>
+
+    <!-- Header -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <h1 class="text-4xl md:text-5xl font-bold text-teal-600 mb-4">
+                Personal Blog
+            </h1>
+            <p class="text-gray-600 text-lg">
+                Stories, reflections, and insights from life in Thailand.
+            </p>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="max-w-4xl mx-auto mt-12 fade-in delay-100">
+            <img 
+                src="http://static.photos/writing/1024x576/9" 
+                alt="Personal blog" 
+                class="w-full rounded-2xl shadow-xl object-cover"
+            >
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="max-w-5xl mx-auto mt-16 grid md:grid-cols-2 gap-12 fade-in delay-200">
+
+            <!-- Left Column -->
+            <div>
+                <h2 class="text-2xl font-bold text-teal-600 mb-6">
+                    About the Blog
+                </h2>
+
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    This blog captures my thoughts, observations, and unique experiences while living in Thailand.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    From cultural differences to practical expat life, I share everything I learn along the way.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-8">
+                    It’s a mix of personal storytelling, travel highlights, and helpful knowledge for anyone interested in Thai life.
+                </p>
+
+                <!-- Info Box -->
+                <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-yellow-400 shadow-sm">
+                    <h3 class="text-xl font-bold text-yellow-700 mb-4">Blog Categories</h3>
+
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="pen-tool" class="text-teal-500 mr-3 mt-1"></i>
+                            <span>Cultural Insights</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="pen-tool" class="text-teal-500 mr-3 mt-1"></i>
+                            <span>Expat Life</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="pen-tool" class="text-teal-500 mr-3 mt-1"></i>
+                            <span>Travel Stories</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="pen-tool" class="text-teal-500 mr-3 mt-1"></i>
+                            <span>Language Learning</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div>
+                <h2 class="text-2xl font-bold text-teal-600 mb-6">
+                    Featured Posts
+                </h2>
+
+                <div class="space-y-8">
+
+                    <!-- Post 1 -->
+                    <div class="border-b border-gray-200 pb-5">
+                        <h3 class="text-xl font-semibold mb-2">
+                            Understanding Thai Smiles
+                        </h3>
+                        <p class="text-gray-600">
+                            A deeper look into the many meanings behind different types of Thai smiles.
+                        </p>
+                        <a href="#" class="read-link">
+                            Read more <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                        </a>
+                    </div>
+
+                    <!-- Post 2 -->
+                    <div class="border-b border-gray-200 pb-5">
+                        <h3 class="text-xl font-semibold mb-2">
+                            Navigating Thai Bureaucracy
+                        </h3>
+                        <p class="text-gray-600">
+                            Tips and tricks for visas, documents, and official procedures.
+                        </p>
+                        <a href="#" class="read-link">
+                            Read more <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                        </a>
+                    </div>
+
+                    <!-- Post 3 -->
+                    <div class="border-b border-gray-200 pb-5">
+                        <h3 class="text-xl font-semibold mb-2">
+                            Hidden Gems of Northern Thailand
+                        </h3>
+                        <p class="text-gray-600">
+                            Discover lesser-known places worth exploring beyond Chiang Mai.
+                        </p>
+                        <a href="#" class="read-link">
+                            Read more <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+
+    <script>feather.replace();</script>
+</body>
+</html>

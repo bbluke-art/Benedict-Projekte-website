@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bamboo Crafting | Thai Ventures</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<body class="bg-gray-50 font-sans">
+    <custom-navbar></custom-navbar>
+
+    <!-- MAIN CONTENT -->
+    <section class="py-16 px-4 bg-white fade-in">
+        <div class="max-w-4xl mx-auto">
+            
+            <!-- HEADER -->
+            <h1 class="text-4xl font-bold text-center text-teal-600 mb-3">
+                Bamboo Crafting
+            </h1>
+            <p class="text-center text-gray-600 mb-12">
+                Traditional Thai craftsmanship meets modern, sustainable design
+            </p>
+
+            <!-- IMAGE -->
+            <div class="mb-12">
+                <img src="http://static.photos/craft/1024x576/15" 
+                     alt="Bamboo crafts"
+                     class="w-full rounded-xl shadow-lg fade-in">
+            </div>
+
+            <!-- TWO COLUMN SECTION -->
+            <div class="grid md:grid-cols-2 gap-12">
+                
+                <!-- LEFT COLUMN -->
+                <div class="fade-in delay-100">
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Sustainable Creations</h2>
+
+                    <p class="text-lg text-gray-700 mb-4">
+                        Learning and practicing traditional Thai bamboo craftsmanship has allowed me 
+                        to create functional, artistic and environmentally conscious pieces.
+                    </p>
+
+                    <p class="text-lg text-gray-700 mb-4">
+                        From furniture to everyday household items, each creation blends local 
+                        techniques with my personal contemporary design approach.
+                    </p>
+
+                    <p class="text-lg text-gray-700 mb-6">
+                        This project celebrates Thailand’s artisanal heritage while promoting 
+                        sustainable material use.
+                    </p>
+
+                    <!-- PROJECT ASPECTS BOX -->
+                    <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-teal-600 shadow-sm">
+                        <h3 class="text-xl font-bold text-teal-700 mb-4">Project Aspects</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-600 mr-2 mt-1"></i>
+                                Handcrafted bamboo furniture
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-600 mr-2 mt-1"></i>
+                                Decorative household items
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-teal-600 mr-2 mt-1"></i>
+                                Sustainable material workshops
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="fade-in delay-200">
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Creative Process</h2>
+
+                    <div class="space-y-8">
+
+                        <!-- MATERIALS -->
+                        <div>
+                            <h3 class="text-xl font-semibold text-teal-700 mb-2">Materials</h3>
+                            <p class="text-gray-700">
+                                Locally sourced bamboo is carefully treated, dried and prepared to ensure durability, 
+                                flexibility and sustainability.
+                            </p>
+                        </div>
+
+                        <!-- TECHNIQUES -->
+                        <div>
+                            <h3 class="text-xl font-semibold text-teal-700 mb-2">Techniques</h3>
+                            <ul class="list-disc pl-5 text-gray-700">
+                                <li>Traditional Thai bending techniques</li>
+                                <li>Joinery crafted entirely without nails or screws</li>
+                                <li>Natural, chemical-free finishing processes</li>
+                            </ul>
+                        </div>
+
+                        <!-- WORKSHOPS -->
+                        <div>
+                            <h3 class="text-xl font-semibold text-teal-700 mb-2">Workshops</h3>
+                            <p class="text-gray-700">
+                                Occasionally, small workshops introduce beginners to the basics 
+                                of bamboo crafting and sustainable design.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

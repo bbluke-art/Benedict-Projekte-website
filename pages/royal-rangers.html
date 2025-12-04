@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Rangers | Thai Ventures</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Royal Rangers Thailand — Christian-based youth development and scouting program with outdoor adventures, leadership training and community service.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Royal Rangers Thailand">
+    <meta property="og:description" content="Empowering Thai youth through Christian scouting, leadership, and outdoor programs.">
+    <meta property="og:type" content="website">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <custom-navbar></custom-navbar>
+
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="text-4xl font-bold text-center text-teal-600 mb-3">
+                Royal Rangers Thailand
+            </h1>
+            <p class="text-center text-gray-600 mb-12">
+                Christian scouting program for youth development
+            </p>
+
+            <div class="mb-10">
+                <img src="http://static.photos/outdoor/1024x576/2" alt="Royal Rangers"
+                     class="w-full rounded-xl shadow-lg">
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+
+                <!-- Left Section -->
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Program Overview</h2>
+
+                    <p class="text-lg mb-4">
+                        Royal Rangers is an international Christian-based scouting program that develops young
+                        people mentally, physically, spiritually, and socially.
+                    </p>
+
+                    <p class="text-lg mb-4">
+                        Through outdoor activities, skills training, and mentorship, we help Thai youth grow into
+                        responsible leaders and strong community members.
+                    </p>
+
+                    <p class="text-lg mb-6">
+                        Our program emphasizes character development, teamwork, and faith-based values.
+                    </p>
+
+                    <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-gold-500 shadow-sm">
+                        <h3 class="text-xl font-bold text-gold-600 mb-4">Age Groups</h3>
+
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="users" class="text-teal-500 mr-2 mt-1"></i>
+                                Ranger Kids (5–8 years)
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="text-teal-500 mr-2 mt-1"></i>
+                                Discovery Rangers (9–11 years)
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="text-teal-500 mr-2 mt-1"></i>
+                                Adventure Rangers (12–14 years)
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="text-teal-500 mr-2 mt-1"></i>
+                                Expedition Rangers (15–18 years)
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Section -->
+                <div>
+                    <h2 class="text-2xl font-bold text-teal-600 mb-4">Activities & Events</h2>
+
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-1">Weekly Meetings</h3>
+                            <p class="text-gray-700">
+                                Every Saturday with activities tailored to each age group's developmental needs.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-1">Camping & Outdoors</h3>
+                            <p class="text-gray-700">
+                                Monthly outdoor adventures including hiking, camping, and survival skills training.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-1">Community Service</h3>
+                            <p class="text-gray-700">
+                                Regular service projects teaching youth the value of helping their communities.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-1">Annual Events</h3>
+                            <p class="text-gray-700">
+                                Special camps, competitions, and conferences with groups across Thailand.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="../components/navbar.js"></script>
+    <script src="../components/footer.js"></script>
+    <script src="../script.js"></script>
+
+    <script>
+        // Feather icons after components rendered
+        window.addEventListener("DOMContentLoaded", () => {
+            feather.replace();
+        });
+    </script>
+
+</body>
+</html>

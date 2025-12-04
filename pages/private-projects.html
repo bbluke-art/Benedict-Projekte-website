@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Private Projects | Thai Ventures</title>
+    <meta name="description" content="Explore personal and private projects including development, travel, craftsmanship, fitness, and life experiences in Thailand.">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind & Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <custom-navbar></custom-navbar>
+
+    <!-- Header Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-teal-600 fade-in">
+                My Private Projects
+            </h1>
+            <p class="mt-4 text-gray-600 max-w-2xl mx-auto fade-in delay-100">
+                A collection of my personal ventures, hobbies, and ongoing passion projects inspired by life in Thailand.
+            </p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 fade-in delay-200">
+
+            <!-- Project Card Component -->
+            <div class="project-card bg-gray-50 rounded-2xl p-6 border border-gray-200 transition-all">
+                <div class="flex items-center mb-4">
+                    <div class="bg-yellow-100 text-yellow-700 p-3 rounded-full mr-4">
+                        <i data-feather="star" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-xl font-bold">Personal Blog</h2>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    A personal blog sharing experiences and insights about life in Thailand — from culture to technology and daily moments.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tag">Writing</span>
+                    <span class="tag">Thai Culture</span>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card bg-gray-50 rounded-2xl p-6 border border-gray-200 transition-all">
+                <div class="flex items-center mb-4">
+                    <div class="bg-yellow-100 text-yellow-700 p-3 rounded-full mr-4">
+                        <i data-feather="code" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-xl font-bold">Language Learning App</h2>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    A Thai learning application focused on practical conversation skills tailored for foreigners living in Thailand.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tag">Development</span>
+                    <span class="tag">Education</span>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card bg-gray-50 rounded-2xl p-6 border border-gray-200 transition-all">
+                <div class="flex items-center mb-4">
+                    <div class="bg-yellow-100 text-yellow-700 p-3 rounded-full mr-4">
+                        <i data-feather="map" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-xl font-bold">Holiday Adventures</h2>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    Exploring Thailand’s mountains, beaches, and cultural gems and documenting everything along the journey.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tag">Travel</span>
+                    <span class="tag">Photography</span>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card bg-gray-50 rounded-2xl p-6 border border-gray-200 transition-all">
+                <div class="flex items-center mb-4">
+                    <div class="bg-yellow-100 text-yellow-700 p-3 rounded-full mr-4">
+                        <i data-feather="tool" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-xl font-bold">Bamboo Crafting</h2>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    Creating functional and artistic pieces using traditional Thai bamboo techniques, focusing on sustainability.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tag">Craftsmanship</span>
+                    <span class="tag">Sustainability</span>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card bg-gray-50 rounded-2xl p-6 border border-gray-200 transition-all">
+                <div class="flex items-center mb-4">
+                    <div class="bg-yellow-100 text-yellow-700 p-3 rounded-full mr-4">
+                        <i data-feather="activity" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-xl font-bold">Triathlon Training</h2>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    Training for endurance races while adapting to Thailand’s tropical climate and diverse terrain.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tag">Fitness</span>
+                    <span class="tag">Endurance</span>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card bg-gray-50 rounded-2xl p-6 border border-gray-200 transition-all">
+                <div class="flex items-center mb-4">
+                    <div class="bg-yellow-100 text-yellow-700 p-3 rounded-full mr-4">
+                        <i data-feather="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-xl font-bold">Coding Projects</h2>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    Various software tools and applications inspired by daily life and real needs experienced in Thailand.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tag">Programming</span>
+                    <span class="tag">Innovation</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+
+</body>
+</html>
