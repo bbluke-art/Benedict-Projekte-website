@@ -3,274 +3,96 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Thai Ventures | Projects in Thailand</title>
+    <title>Thai Ventures | Home</title>
 
-    <!-- Load Tailwind FIRST -->
+    <!-- TailwindCSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Your custom CSS AFTER Tailwind (so your CSS wins) -->
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- Feather Icons (only once) -->
+    <!-- Feather Icons -->
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
 
-    <!-- Tailwind Custom Colors -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        teal: {
-                            500: '#38B2AC',
-                            600: '#319795',
-                        },
-                        gold: {
-                            500: '#D4AF37',
-                            600: '#C9A227',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <!-- Your Main Stylesheet -->
+    <link rel="stylesheet" href="/Benedict-Projekte-website/style.css" />
 </head>
 
 <body class="bg-gray-50 font-sans">
 
-    <!-- Navbar Auto-Loaded -->
-    <div id="navbar"></div>
+    <!-- Navbar Component -->
+    <custom-navbar></custom-navbar>
 
-    <!-- Hero Section -->
-    <section class="relative bg-teal-500 text-white py-20 px-4">
-        <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/2 mb-10 md:mb-0">
-                    <h1 class="text-4xl md:text-5xl font-bold mb-4">
-                        Building Bridges in <span class="text-gold-500">Thailand</span>
-                    </h1>
-                    <p class="text-xl mb-6">
-                        Sharing knowledge, fostering growth, and connecting cultures through education and community projects.
-                    </p>
-                    <a href="#projects" class="bg-gold-500 hover:bg-gold-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 inline-flex items-center">
-                        See My Projects
-                        <i data-feather="arrow-down" class="ml-2"></i>
-                    </a>
-                </div>
-                <div class="md:w-1/2 flex justify-center">
-                    <img src="http://static.photos/travel/640x360/42" 
-                         alt="Thailand landscape" 
-                         class="rounded-xl shadow-2xl max-w-full h-auto border-4 border-gold-500" />
-                </div>
-            </div>
-        </div>
-        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-gray-50 to-transparent"></div>
-    </section>
-
-    <!-- About Section -->
-    <section class="py-16 px-4 bg-white">
+    <!-- HERO SECTION -->
+    <section class="bg-white py-20 px-6 text-center">
         <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold text-center text-teal-600 mb-12">My Journey in Thailand</h2>
-            <div class="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                    <p class="text-lg mb-4">
-                        Hello! I'm an educator and community builder currently based in Thailand, where I combine my passion for teaching with cultural exchange.
-                    </p>
-                    <p class="text-lg mb-4">
-                        Thailand's rich culture and welcoming people inspired me to start various initiatives that empower local communities through education and skill development.
-                    </p>
-                    <p class="text-lg">
-                        My work focuses on creating sustainable impact through IT education, youth development programs, and language instruction.
-                    </p>
-                </div>
+            <h1 class="text-4xl font-bold text-teal-600 mb-4">
+                Welcome to Thai Ventures
+            </h1>
+            <p class="text-gray-600 text-lg">
+                Showcasing projects and community initiatives inspired by life in Thailand.
+            </p>
 
-                <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-gold-500">
-                    <h3 class="text-xl font-bold text-gold-600 mb-4">Why Thailand?</h3>
-                    <ul class="space-y-3">
-                        <li class="flex items-start">
-                            <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
-                            <span>The warmth and hospitality of Thai people</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
-                            <span>Opportunities to make a meaningful difference</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
-                            <span>Beautiful blend of tradition and modernity</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i data-feather="check-circle" class="text-teal-500 mr-2 mt-1"></i>
-                            <span>Thriving communities eager to learn and grow</span>
-                        </li>
-                    </ul>
-                </div>
+            <div class="mt-10">
+                <img 
+                    src="https://static.photos/travel/1024x576/12" 
+                    alt="Thailand scenery"
+                    class="w-full rounded-2xl shadow-xl"
+                />
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+    <!-- FEATURED PROJECTS -->
+    <section class="py-16 bg-gray-100 px-6">
+        <div class="max-w-5xl mx-auto text-center mb-10">
+            <h2 class="text-3xl font-bold text-teal-600">Featured Projects</h2>
+            <p class="text-gray-600 mt-2">Explore some of my latest work</p>
+        </div>
 
-            <div class="flex justify-center space-x-4 mb-12">
-                <h2 class="text-3xl font-bold text-center text-teal-600">My Thailand Projects</h2>
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
 
-                <div class="flex items-center space-x-2">
-                    <a href="pages/official-projects.html" 
-                       class="bg-teal-500 hover:bg-teal-600 text-white font-medium py-2 px-4 rounded-lg transition duration-300">
-                        Official
-                    </a>
+            <!-- Project 1 -->
+            <a 
+                href="/Benedict-Projekte-website/pages/football-training.html"
+                class="bg-white rounded-xl shadow hover:shadow-lg transition p-5 block"
+            >
+                <img src="https://static.photos/sport/512x288/4" class="rounded-lg mb-4" />
+                <h3 class="text-xl font-semibold text-teal-600">Football Training</h3>
+                <p class="text-gray-600 text-sm mt-2">Youth development through sports</p>
+            </a>
 
-                    <a href="pages/private-projects.html" 
-                       class="bg-gold-500 hover:bg-gold-600 text-white font-medium py-2 px-4 rounded-lg transition duration-300">
-                        Private
-                    </a>
-                </div>
-            </div>
+            <!-- Project 2 -->
+            <a 
+                href="/Benedict-Projekte-website/pages/english-tuition.html"
+                class="bg-white rounded-xl shadow hover:shadow-lg transition p-5 block"
+            >
+                <img src="https://static.photos/education/512x288/3" class="rounded-lg mb-4" />
+                <h3 class="text-xl font-semibold text-teal-600">English Tuition</h3>
+                <p class="text-gray-600 text-sm mt-2">Interactive English education</p>
+            </a>
 
-            <div class="grid md:grid-cols-3 gap-8">
+            <!-- Project 3 -->
+            <a 
+                href="/Benedict-Projekte-website/pages/coding-projects.html"
+                class="bg-white rounded-xl shadow hover:shadow-lg transition p-5 block"
+            >
+                <img src="https://static.photos/technology/512x288/8" class="rounded-lg mb-4" />
+                <h3 class="text-xl font-semibold text-teal-600">Coding Projects</h3>
+                <p class="text-gray-600 text-sm mt-2">Programming tools & apps</p>
+            </a>
 
-                <!-- IT Courses -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
-                    <img src="http://static.photos/technology/640x360/1" 
-                         alt="IT Course" class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <div class="flex items-center mb-2">
-                            <div class="bg-teal-100 text-teal-800 p-2 rounded-full mr-3">
-                                <i data-feather="code" class="w-5 h-5"></i>
-                            </div>
-                            <h3 class="text-xl font-bold">IT Education</h3>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Teaching essential digital skills to prepare students for Thailand's growing tech industry.
-                        </p>
-                        <a href="pages/it-courses.html" 
-                           class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
-                            Learn more
-                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Royal Rangers -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
-                    <img src="http://static.photos/outdoor/640x360/2" 
-                         alt="Royal Rangers" class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <div class="flex items-center mb-2">
-                            <div class="bg-gold-100 text-gold-800 p-2 rounded-full mr-3">
-                                <i data-feather="compass" class="w-5 h-5"></i>
-                            </div>
-                            <h3 class="text-xl font-bold">Royal Rangers</h3>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Christian scouting program developing leadership and adventure skills in Thai youth.
-                        </p>
-                        <a href="pages/royal-rangers.html" 
-                           class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
-                            Learn more
-                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- English Tuition -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
-                    <img src="http://static.photos/education/640x360/3" 
-                         alt="English Tuition" class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <div class="flex items-center mb-2">
-                            <div class="bg-teal-100 text-teal-800 p-2 rounded-full mr-3">
-                                <i data-feather="book-open" class="w-5 h-5"></i>
-                            </div>
-                            <h3 class="text-xl font-bold">English Tuition</h3>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Engaging English lessons helping Thai students build confidence and fluency.
-                        </p>
-                        <a href="pages/english-tuition.html" 
-                           class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
-                            Learn more
-                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Football Training -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
-                    <img src="http://static.photos/sport/640x360/4" 
-                         alt="Football Training" class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <div class="flex items-center mb-2">
-                            <div class="bg-gold-100 text-gold-800 p-2 rounded-full mr-3">
-                                <i data-feather="activity" class="w-5 h-5"></i>
-                            </div>
-                            <h3 class="text-xl font-bold">Football Training</h3>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Youth football program promoting teamwork, discipline and healthy lifestyles.
-                        </p>
-                        <a href="pages/football-training.html" 
-                           class="text-teal-500 font-medium hover:text-teal-600 inline-flex items-center">
-                            Learn more
-                            <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
         </div>
     </section>
 
-    <!-- Testimonials -->
-    <section class="py-16 px-4 bg-teal-600 text-white">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-12">Impact Stories</h2>
+    <!-- FOOTER -->
+    <custom-footer></custom-footer>
 
-            <div class="space-y-8">
+    <!-- Component Scripts (IMPORTANT: ABSOLUTE PATHS!) -->
+    <script src="/Benedict-Projekte-website/components/navbar.js"></script>
+    <script src="/Benedict-Projekte-website/components/footer.js"></script>
 
-                <div class="bg-teal-700 p-6 rounded-xl">
-                    <div class="flex items-start">
-                        <div class="mr-4">
-                            <div class="bg-gold-500 text-teal-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl">
-                                AS
-                            </div>
-                        </div>
-                        <div>
-                            <p class="italic mb-2">
-                                "The IT course completely changed my career prospects."
-                            </p>
-                            <p class="font-medium">— Anucha S., Student</p>
-                        </div>
-                    </div>
-                </div>
+    <!-- Main Script -->
+    <script src="/Benedict-Projekte-website/js/script.js"></script>
 
-                <div class="bg-teal-700 p-6 rounded-xl">
-                    <div class="flex items-start">
-                        <div class="mr-4">
-                            <div class="bg-gold-500 text-teal-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl">
-                                PK
-                            </div>
-                        </div>
-                        <div>
-                            <p class="italic mb-2">
-                                "My son has grown so much in confidence since joining Royal Rangers."
-                            </p>
-                            <p class="font-medium">— Pimchanok K., Parent</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer Auto-Loaded -->
-    <div id="footer"></div>
-
-    <!-- Uses your JS loader to inject navbar + footer -->
-    <script src="script.js"></script>
-
+    <!-- Activate Feather Icons -->
     <script>
         feather.replace();
     </script>
